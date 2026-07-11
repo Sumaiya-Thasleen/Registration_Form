@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real‑time Registration Form</title>
+  <!-- style.css is linked in the head -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create Account</h2>
+    <form id="registerForm" novalidate>
+      <!-- Name -->
+      <div class="input-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter your full name" required>
+        <span class="error-message" id="nameError"></span>
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+        <span class="error-message" id="emailError"></span>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Min 6 characters" required>
+        <span class="error-message" id="passwordError"></span>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Re‑enter password" required>
+        <span class="error-message" id="confirmError"></span>
+      </div>
+
+      <button type="submit" id="submitBtn">Register</button>
+    </form>
+    <div id="formFeedback" class="feedback-message"></div>
+  </div>
+
+  <!-- script.js is loaded at the end for better performance -->
+  <script src="script.js"></script>
+</body>
+</html>
